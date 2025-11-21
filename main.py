@@ -4,9 +4,9 @@ import numpy as np
 
 st.title("Hello Streamlit!")
 
-selected = st.sidebar.selectbox("Choose your favorite:", ["Vẽđồthịhàmsốcơbản", "So sánh hai hàm trên cùng biểu đồ", "Đồ thị hàm bậc 2", "Khảo sát bằng Slider", "Heatmap"])
+selected = st.sidebar.selectbox("Choose your favorite:", ["Vẽ đồ thị hàm số cơ bản", "So sánh hai hàm trên cùng biểu đồ", "Đồ thị hàm bậc 2", "Khảo sát bằng Slider", "Heatmap", "Streamlit Chat"])
 
-if selected == "Vẽđồthịhàmsốcơbản":
+if selected == "Vẽ đồ thị hàm số cơ bản":
 	st.header("Vẽ đồ thị hàm số cơ bản")
 	st.write("Nội dung về vẽ đồ thị hàm số cơ bản.")
 
